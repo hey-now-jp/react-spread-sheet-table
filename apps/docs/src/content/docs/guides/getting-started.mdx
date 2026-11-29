@@ -7,10 +7,24 @@ sidebar:
 
 ## インストール
 
+プロジェクトの `.npmrc` に次の1行を追加すると、npm と pnpm は `@hey-now-jp` のパッケージを GitHub Packages から取得します。
+
+```ini
+@hey-now-jp:registry=https://npm.pkg.github.com
+```
+
+開発端末で次のコマンドを実行します。ユーザー名には GitHub のユーザー名を、パスワードには `read:packages` 権限を持つ personal access token (classic) を入力してください。
+
 ```bash
-pnpm add @heynow-jp/react-spread-sheet-table
+npm login --scope=@hey-now-jp --registry=https://npm.pkg.github.com --auth-type=legacy
+```
+
+ログイン後、パッケージをインストールします。
+
+```bash
+pnpm add @hey-now-jp/react-spread-sheet-table
 # or
-npm install @heynow-jp/react-spread-sheet-table
+npm install @hey-now-jp/react-spread-sheet-table
 ```
 
 ### スタイルの読み込み
@@ -18,7 +32,7 @@ npm install @heynow-jp/react-spread-sheet-table
 アプリのエントリポイントで CSS を import してください。テーマ変数を含むグローバルな CSS です。
 
 ```ts
-import '@heynow-jp/react-spread-sheet-table/styles.css'
+import '@hey-now-jp/react-spread-sheet-table/styles.css'
 ```
 
 読み込み箇所の例:
@@ -32,8 +46,8 @@ import '@heynow-jp/react-spread-sheet-table/styles.css'
 ## 基本的な使い方
 
 ```tsx
-import { SpreadSheetTable, useSpreadSheetTable } from '@heynow-jp/react-spread-sheet-table'
-import type { ColumnDef } from '@heynow-jp/react-spread-sheet-table'
+import { SpreadSheetTable, useSpreadSheetTable } from '@hey-now-jp/react-spread-sheet-table'
+import type { ColumnDef } from '@hey-now-jp/react-spread-sheet-table'
 
 type Row = {
   id: string

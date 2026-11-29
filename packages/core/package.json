@@ -1,5 +1,5 @@
 {
-  "name": "@heynow-jp/react-spread-sheet-table",
+  "name": "@hey-now-jp/react-spread-sheet-table",
   "version": "0.2.2",
   "description": "A React spreadsheet table component with sorting, filtering, inline editing, and undo/redo support",
   "type": "module",
@@ -33,6 +33,7 @@
     }
   },
   "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
     "access": "public",
     "main": "./dist/index.cjs",
     "module": "./dist/index.js",

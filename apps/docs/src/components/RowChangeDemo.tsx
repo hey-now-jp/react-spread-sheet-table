@@ -1,5 +1,5 @@
-import type { ColumnDef, ProcessRowChange } from '@heynow-jp/react-spread-sheet-table'
-import { SpreadSheetTable, useSpreadSheetTable } from '@heynow-jp/react-spread-sheet-table'
+import type { ColumnDef, ProcessRowChange } from '@hey-now-jp/react-spread-sheet-table'
+import { SpreadSheetTable, useSpreadSheetTable } from '@hey-now-jp/react-spread-sheet-table'
 import { useState } from 'react'
 
 type Shift = {

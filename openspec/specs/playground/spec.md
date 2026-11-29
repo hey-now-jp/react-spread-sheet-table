@@ -54,7 +54,7 @@ pnpm workspaces によるモノレポ構成を提供しなければならない�
 
 - `pnpm-workspace.yaml` で `packages/*` と `apps/*` を定義
 - ルート `package.json` に共通スクリプトを定義
-- docs は `@heynow-jp/react-spread-sheet-table: "workspace:*"` で core を参照
+- docs は `@hey-now-jp/react-spread-sheet-table: "workspace:*"` で core を参照
 
 #### Scenario: Install all dependencies
 - **WHEN** ルートで `pnpm install` を実行する
