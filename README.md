@@ -1,4 +1,4 @@
-# @heynow-jp/react-spread-sheet-table
+# @hey-now-jp/react-spread-sheet-table
 
 A spreadsheet-style table component for React with inline editing, sorting, filtering, and more.
 
@@ -10,16 +10,28 @@ A spreadsheet-style table component for React with inline editing, sorting, filt
 
 ## Install
 
+Add the scope to your project's `.npmrc` so npm and pnpm use GitHub Packages for `@hey-now-jp`:
+
+```ini
+@hey-now-jp:registry=https://npm.pkg.github.com
+```
+
+On your machine, log in with your GitHub username and a personal access token (classic) with the `read:packages` scope. Enter the token at the password prompt.
+
 ```bash
-npm install @heynow-jp/react-spread-sheet-table
+npm login --scope=@hey-now-jp --registry=https://npm.pkg.github.com --auth-type=legacy
+```
+
+```bash
+npm install @hey-now-jp/react-spread-sheet-table
 # or
-pnpm add @heynow-jp/react-spread-sheet-table
+pnpm add @hey-now-jp/react-spread-sheet-table
 ```
 
 Import the stylesheet in your app entry point:
 
 ```ts
-import '@heynow-jp/react-spread-sheet-table/styles.css'
+import '@hey-now-jp/react-spread-sheet-table/styles.css'
 ```
 
 | Framework | Where to import |
@@ -35,7 +47,7 @@ import {
   SpreadSheetTable,
   useSpreadSheetTable,
   type ColumnDef,
-} from '@heynow-jp/react-spread-sheet-table'
+} from '@hey-now-jp/react-spread-sheet-table'
 
 type Row = { id: string; name: string; age: number }
 
